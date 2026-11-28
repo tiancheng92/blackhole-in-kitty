@@ -1,0 +1,11 @@
+.{
+    .name = .blackhole,
+    .fingerprint = 0x1712960c7ffc7713,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "build.zig",  "build.zig.zon", "blackhole.zig", "metal_darwin.m", "reference.cc", "ring_transport.c",
+        "kerr_api.h", "kerr_core.h",   "ellis.h",       "infall.h",       "src",          "shaders",
+        "deps",       "tools",         "testdata",      "README.md",      "docs",
+    },
+}
